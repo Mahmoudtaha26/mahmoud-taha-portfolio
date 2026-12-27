@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahmoud Taha · Cybersecurity · Cloud · Linux · Games</title>
+  <meta name="description" content="Mahmoud Taha — Cybersecurity engineer, AI & Computer Vision (OpenCV/YOLO), Cloud & Kubernetes, Linux systems, IoT/Robotics, Full-Stack & Game Development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Syne:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Decrypting Preloader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-tag">[ decrypting // mahmoud_taha.sys ]</span>
+      <span id="loader-count">000</span>
+    </div>
+    <div class="loader-bar"><i></i></div>
+  </div>
+
+  <!-- Custom Cursor, Spotlight, Progress & Grain -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"><span id="cursor-label"></span></div>
+  <div id="spotlight"></div>
+  <div id="progress"></div>
+  <div class="grain"></div>
+
+  <!-- Fixed Editorial Header (Video-Inspired) -->
+  <header class="nav">
+    <a href="#hero" class="brand" data-cursor="hover" aria-label="Mahmoud Taha Home">
+      <span class="avatar-ring">
+        <img src="assets/badge-portrait.jpg" alt="Mahmoud Taha" />
+      </span>
+      <span class="brand-code">&gt;_mahmoud</span>
+    </a>
+
+    <div class="nav-right">
+      <button type="button" class="menu-pill magnetic" id="menu-toggle" data-cursor="hover" aria-expanded="false" aria-controls="menu-overlay">
+        <span class="menu-text">MENU</span>
+        <span class="menu-bars"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Prominent Floating Interactive Terminal Dock (Bottom-Left) -->
+  <button type="button" class="term-dock magnetic" id="term-toggle" data-cursor="open" aria-label="Open interactive terminal">
+    <span class="td-icon">&gt;_</span>
+    <span class="td-copy">
+      <strong>OPEN TERMINAL</strong>
+      <em>run interactive shell</em>
+    </span>
+    <span class="td-key"><i class="td-led"></i>`</span>
+  </button>
+
+  <!-- Fullscreen Navigation Overlay -->
+  <div class="menu-overlay" id="menu-overlay" aria-hidden="true">
+    <div class="menu-backdrop"></div>
+    <div class="menu-panel">
+      <div class="menu-meta">
+        <span>NAVIGATION // DIRECTORY</span>
+        <span id="menu-clock">--:--:--</span>
+      </div>
+      <nav class="menu-links">
+        <a href="#hero" data-cursor="open"><em>00</em><span>Intro</span></a>
+        <a href="#about" data-cursor="open"><em>01</em><span>About</span></a>
+        <a href="#services" data-cursor="open"><em>02</em><span>Capabilities</span></a>
+        <a href="#work" data-cursor="open"><em>03</em><span>Selected Work</span></a>
+        <a href="#arsenal" data-cursor="open"><em>04</em><span>Core Stack</span></a>
+        <a href="#values" data-cursor="open"><em>05</em><span>Values &amp; Path</span></a>
+        <a href="#contact" data-cursor="open"><em>06</em><span>Contact</span></a>
+      </nav>
+      <div class="menu-foot">
+        <a href="mailto:mahmudaladl927@gmail.com" data-cursor="hover">mahmudaladl927@gmail.com</a>
+        <a href="tel:+201015665456" data-cursor="hover">+20 101 566 5456</a>
+        <a href="https://github.com/Mahmoudtaha26" target="_blank" rel="noopener" data-cursor="hover">GitHub ↗</a>
+        <a href="resume.pdf" download="Mahmoud_Taha_CV.pdf" data-cursor="hover">Download CV ↓</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section Indicator Dots -->
+  <aside class="dots" id="dots"></aside>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section id="hero" data-theme="night" data-label="Intro">
+      <!-- Moody Studio-Lit Full-Bleed Portrait Backdrop -->
+      <div class="hero-backdrop" id="hero-backdrop">
+        <img src="assets/hero-portrait.jpg" alt="Mahmoud Taha" id="hero-bg-img" />
+        <div class="hero-vignette"></div>
+      </div>
+
+      <!-- Hover zone above center to illuminate portrait like the video -->
+      <div class="portrait-lens" id="portrait-lens" data-cursor="inspect" aria-hidden="true"></div>
+
+      <!-- Verlet Physics Lanyard Canvas -->
+      <canvas id="rope"></canvas>
+
+      <!-- Middle-Left Location Chip & Status -->
+      <div class="hero-left reveal-up">
+        <div class="loc-row">
+          <div class="loc-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="9.5"/>
+              <path d="M2.5 12h19M12 2.5c2.6 2.8 4 6 4 9.5s-1.4 6.7-4 9.5c-2.6-2.8-4-6-4-9.5s1.4-6.7 4-9.5Z"/>
+            </svg>
+          </div>
+          <div class="loc-text">
+            <span>BASED IN EGYPT,</span>
+            <span>WORKING GLOBALLY</span>
+          </div>
+        </div>
+        <div class="status-pill">
+          <span class="blink-dot"></span>
+          <span>CYBERSECURITY &amp; SYSTEMS</span>
+          <span class="sep">·</span>
+          <span id="clock">--:--:--</span>
+        </div>
+      </div>
+
+      <!-- Middle-Right Editorial Bio -->
+      <div class="hero-right reveal-up">
+        <p class="hero-bio">
+          Cybersecurity &amp; multi-domain engineer. 40+ builds spanning DFIR &amp; SIEM security, OpenCV/YOLO AI, Raspberry Pi &amp; ESP32 IoT, Kubernetes cloud, Laravel/C++ apps, and UE5/Unity/Godot games.
+        </p>
+        <p class="hero-hint">
+          ↖ grab &amp; throw the badge &nbsp;·&nbsp;
+          <button type="button" class="replay-btn" id="replay-throw" data-cursor="hover">↺ replay throw</button>
+          &nbsp;·&nbsp; <kbd>`</kbd> shell
+        </p>
+      </div>
+
+      <!-- Giant Split Foreground Wordmark (MAHMOUD white / TAHA electric blue) -->
+      <div class="hero-wordmark-wrap" id="hero-content">
+        <h1 class="hero-wordmark" id="hero-name" aria-label="Mahmoud Taha">MAHMOUD TAHA</h1>
+      </div>
+
+      <!-- Interactive Verlet Lanyard Badge -->
+      <div id="badge" data-cursor="drag">
+        <div class="badge-inner" id="badge-inner">
+          <div class="badge-clip"></div>
+          <div class="badge-head">
+            <span>Lanyard Portfolio</span>
+            <span class="badge-lvl">LVL 5 <i class="led"></i></span>
+          </div>
+          <div class="badge-photo photo-wrap">
+            <img src="assets/badge-portrait.jpg" alt="Mahmoud Taha" class="ph" />
+            <div class="photo-fallback">MT</div>
+            <div class="scan"></div>
+          </div>
+          <div class="badge-chip">OPEN FOR PROJECTS</div>
+          <div class="badge-name">Mahmoud</div>
+          <div class="badge-role">CYBERSECURITY &amp; SYSTEMS</div>
+          <div class="badge-foot">
+            <span class="badge-id">ID · MT-0x7F3A</span>
+            <div class="barcode"></div>
+          </div>
+          <div class="holo" id="holo"></div>
+        </div>
+      </div>
+
+      <div class="scroll-cue"><span></span>scroll</div>
+    </section>
+
+    <!-- ================= VELOCITY MARQUEE ================= -->
+    <div class="marquee" id="marquee">
+      <div class="mq-row"><div class="mq-track">CYBERSECURITY ✦ CLOUD ✦ LINUX ✦ IOT / OT ✦ SOFTWARE ENGINEERING ✦ GAME DEV ✦&nbsp;</div></div>
+      <div class="mq-row rev"><div class="mq-track outline">BREAK IT ✦ SECURE IT ✦ SHIP IT ✦ BREAK IT ✦ SECURE IT ✦ SHIP IT ✦&nbsp;</div></div>
+    </div>
+
+    <!-- ================= (01) ABOUT ================= -->
+    <section id="about" data-theme="abyss" data-label="About">
+      <p class="tag">(01) ABOUT</p>
+      <p class="big-reveal" id="about-text">
+        I build and defend systems end to end — from DFIR labs, custom SIEMs and Python compilers to OpenCV &amp; YOLO vision, Raspberry Pi &amp; ESP32 hardware, Kubernetes clusters, and Unreal/Unity worlds.
+      </p>
+
+      <div class="hairline"></div>
+
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="about-photo photo-wrap glitch" data-cursor="hover">
+            <img src="assets/about-portrait.jpg" alt="" class="ph l1" />
+            <img src="assets/about-portrait.jpg" alt="" class="ph l2" />
+            <img src="assets/about-portrait.jpg" alt="Mahmoud Taha" class="ph l3" />
+            <div class="photo-fallback">MT</div>
+            <div class="frame-corners"><i></i><i></i><i></i><i></i></div>
+            <span class="photo-tag">// subject: mahmoud_taha.exe</span>
+          </div>
+
+          <div class="est-badge">
+            <div class="est-square">40+<br />BUILDS</div>
+            <div class="est-copy">
+              <strong>SECURITY · AI · IOT · CLOUD · GAMES</strong>
+              <span>40+ COMPLETED TECHNICAL &amp; CREATIVE PROJECTS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <p class="about-p">
+            I've grown through relentless hands-on building — configuring DFIR labs with Volatility and YARA, engineering Python SIEMs and compilers, training custom YOLO &amp; CNN models, wiring Raspberry Pi &amp; ESP32-CAM hardware, orchestrating Kubernetes pods, and shipping full-stack apps and games across Laravel, C++/Qt, Unreal Engine 5, Unity, and Godot.
+          </p>
+          <p class="about-p strong">
+            Whatever runs on silicon — from microcontrollers and kernels to AI pipelines, cloud clusters, and 3D engines — I want to understand how it breaks and engineer it stronger.
+          </p>
+
+          <ul class="stats">
+            <li><b data-count="45" data-suffix="+">0</b><span>completed projects</span></li>
+            <li><b data-count="10">0</b><span>languages</span></li>
+            <li><b data-count="62">0</b><span>security tests passed</span></li>
+          </ul>
+
+          <a href="#contact" class="connect-row" data-cursor="open">
+            <span>LET'S CONNECT</span>
+            <i class="plus">+</i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= (02) CAPABILITIES (VIDEO HOVER LIST) ================= -->
+    <section id="services" data-theme="void" data-label="Domains">
+      <div class="services-layout">
+        <div class="services-side">
+          <p class="tag">(02) CAPABILITIES</p>
+          <h2 class="condensed-title split">SKILLS &amp;<br />DOMAINS</h2>
+          <p class="side-caption">MY WORK IN MOST PROJECTS COMBINES SEVERAL OF THEM.</p>
+          <div class="active-domain-meta" id="active-domain-meta">
+            <p class="active-desc" id="svc-desc">Hover any discipline to inspect tools and focus areas.</p>
+            <div class="tags" id="svc-tags"></div>
+          </div>
+        </div>
+
+        <div class="services-stage" id="services-stage">
+          <!-- Gliding 4-corner electric blue bracket frame -->
+          <div class="svc-brackets" id="svc-brackets" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+          </div>
+
+          <ul class="services-list" id="services-list"></ul>
+
+          <!-- Floating cursor-tracking tilted preview card -->
+          <div class="svc-preview" id="svc-preview" aria-hidden="true">
+            <div class="svc-preview-ghost"></div>
+            <div class="svc-preview-card">
+              <img id="svc-preview-img" src="assets/svc-cyber.jpg" alt="" />
+              <div class="svc-preview-shade"></div>
+              <span class="svc-preview-label" id="svc-preview-label">01 // CYBERSECURITY</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= (03) WORK (KINETIC INTRO + PINNED HORIZONTAL) ================= -->
+    <section id="work" data-theme="deep" data-label="Work">
+      <div class="work-intro">
+        <p class="tag center">(03) SELECTED WORK</p>
+        <h2 class="kinetic-head">
+          <span>SYSTEMS</span>
+          <span class="inline-pill"><img src="assets/svc-cyber.jpg" alt="" /></span>
+          <span>ENGINEERED</span>
+          <br />
+          <span>TO</span>
+          <span class="inline-pill"><img src="assets/svc-linux.jpg" alt="" /></span>
+          <span>ENDURE</span>
+        </h2>
+      </div>
+
+      <div class="h-wrap" id="h-wrap">
+        <div class="h-pin">
+          <div class="h-head">
+            <div class="h-head-top">
+              <div>
+                <p class="tag">(03) FLAGSHIP SHOWCASE // 14 HIGHLIGHTS</p>
+                <h3 class="condensed-sub">THINGS I'VE BUILT.</h3>
+              </div>
+              <div class="filters" id="filters"></div>
+            </div>
+            <div class="h-progress"><i id="h-bar"></i></div>
+          </div>
+          <div class="h-track" id="h-track"></div>
+        </div>
+      </div>
+
+      <!-- Complete 45+ Project Archive from Project Portfolio -->
+      <div class="archive-wrap" id="archive">
+        <div class="archive-head">
+          <div>
+            <p class="tag">(03B) COMPLETE EXPERIENCE &amp; BUILD ARCHIVE</p>
+            <h3 class="condensed-sub">ALL 45+ PROJECTS &amp; IMPLEMENTATIONS.</h3>
+          </div>
+          <div class="archive-tabs" id="archive-tabs"></div>
+        </div>
+        <div class="archive-grid" id="archive-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= (04) ARSENAL BENTO + BLUE CTA BANNER ================= -->
+    <section id="arsenal" data-theme="obsidian" data-label="Stack">
+      <div class="arsenal-head">
+        <p class="tag">(04) ARSENAL</p>
+        <h2 class="condensed-title split">CORE STACK</h2>
+        <p class="side-caption">PLATFORMS, LANGUAGES &amp; SECURITY TOOLING I BUILD AND HARDEN WITH DAILY.</p>
+      </div>
+
+      <div class="bento" id="bento-grid"></div>
+
+      <!-- Full Multi-Domain Skill Matrix -->
+      <div class="matrix-wrap">
+        <div class="matrix-head">
+          <span class="tag">// FULL TECHNICAL MATRIX</span>
+          <p>Languages, security tooling, AI/CV pipelines, cloud clusters, hardware &amp; 3D engines I work with.</p>
+        </div>
+        <div class="matrix-grid" id="skill-matrix"></div>
+      </div>
+
+      <!-- Signature Full-Width Vivid Electric-Blue Banner CTA (Video 00:22) -->
+      <a href="#contact" class="cta-banner" data-cursor="open">
+        <div class="cta-banner-text">
+          <span class="cta-eyebrow">( YOUR NEXT TEAM OR PROJECT )</span>
+          <strong class="cta-headline">LET'S MAKE YOURS NEXT</strong>
+        </div>
+        <span class="cta-circle magnetic" aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <!-- ================= (05) VALUES & EDUCATION PATH ================= -->
+    <section id="values" data-theme="midnight" data-label="Values">
+      <div class="values-grid">
+        <div class="values-left">
+          <p class="tag">(05) VALUES &amp; PATH</p>
+          <h2 class="condensed-title split">MY<br />VALUES</h2>
+
+          <!-- Self-drawing Education & Leadership Timeline -->
+          <div class="timeline" id="timeline">
+            <div class="t-line"><i id="t-fill"></i></div>
+            <div class="t-item">
+              <span class="t-date">EDUCATION · BSc</span>
+              <h3>Cybersecurity · Elsewedy University (SUTech)</h3>
+              <p>3rd Year BSc Cybersecurity (Polytechnic of Egypt) — Software Security, Cloud &amp; Containers, Advanced Networking, and AI Robotics Graduation Project.</p>
+            </div>
+            <div class="t-item">
+              <span class="t-date">LEADERSHIP &amp; HACKATHONS</span>
+              <div class="nasa-row">
+                <span class="nasa-badge" aria-label="NASA">
+                  <svg viewBox="0 0 64 64" role="img" aria-label="NASA emblem">
+                    <circle cx="32" cy="32" r="30" fill="#0b3d91" stroke="#38bdf8" stroke-width="1.6"/>
+                    <g fill="#ffffff" opacity=".85">
+                      <circle cx="18" cy="18" r="1.1"/><circle cx="25" cy="12" r=".9"/><circle cx="43" cy="15" r="1.2"/>
+                      <circle cx="49" cy="24" r=".9"/><circle cx="15" cy="44" r="1"/><circle cx="45" cy="48" r="1.1"/>
+                      <circle cx="33" cy="52" r=".9"/><circle cx="22" cy="50" r=".8"/>
+                    </g>
+                    <ellipse cx="32" cy="33" rx="25" ry="9" transform="rotate(-24 32 33)" fill="none" stroke="#7dd3fc" stroke-width="1.6"/>
+                    <path d="M12 45 C23 30 34 19 48 13 C38 25 29 36 22 49 C28 38 35 28 45 18" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round"/>
+                    <text x="32" y="37" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="14.5" letter-spacing="1.2">NASA</text>
+                  </svg>
+                </span>
+                <div>
+                  <h3>NASA Space Apps Team Leader</h3>
+                  <span class="sub-role">Show Time Club Board Member</span>
+                </div>
+              </div>
+              <p>Led a competing team at the NASA Space Apps Challenge and serve as a board member for Show Time Club, collaborating across multidisciplinary engineering teams.</p>
+            </div>
+            <div class="t-item">
+              <span class="t-date">CERTIFICATIONS · EARNED</span>
+              <h3>Google Cybersecurity · CCNA · Cisco Linux</h3>
+              <p>Completed the full Google Cybersecurity Professional Certificate, Cisco CCNA, and Cisco Linux certification.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="values-right">
+          <p class="values-intro">
+            I'm proud to be the kind of engineer teams rely on — blending offensive security instincts, systems fluency, and real craft.
+          </p>
+          <div class="values-table" id="values-table"></div>
+        </div>
+      </div>
+
+      <p class="values-closing">+ WHAT I BELIEVE SHAPES STRONGER SYSTEMS.</p>
+    </section>
+  </main>
+
+  <!-- ================= (06) VIVID ELECTRIC-BLUE ARCHITECTURAL FOOTER (VIDEO 00:25-00:34) ================= -->
+  <footer id="contact" class="blue-footer" data-theme="electric" data-label="Contact">
+    <div class="footer-grid">
+      <div class="f-box">
+        <div class="f-box-head"><span>SITEMAP</span><i class="sq"></i></div>
+        <div class="f-cols">
+          <ul>
+            <li><a href="#hero" data-cursor="hover">Home</a></li>
+            <li><a href="#about" data-cursor="hover">About</a></li>
+            <li><a href="#services" data-cursor="hover">Capabilities</a></li>
+          </ul>
+          <ul>
+            <li><a href="#work" data-cursor="hover">Work</a></li>
+            <li><a href="#arsenal" data-cursor="hover">Core Stack</a></li>
+            <li><a href="#values" data-cursor="hover">Values &amp; Path</a></li>
+            <li><button type="button" class="f-link-btn" id="footer-term-btn" data-cursor="hover">Terminal (`)</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="f-box">
+        <div class="f-box-head"><span>DETAILS</span><i class="sq"></i></div>
+        <ul class="f-list">
+          <li><a href="mailto:mahmudaladl927@gmail.com" data-cursor="hover">mahmudaladl927@gmail.com</a></li>
+          <li><a href="tel:+201015665456" data-cursor="hover">+20 101 566 5456</a></li>
+          <li>Based in Egypt, working globally</li>
+          <li>Open for internships &amp; engineering projects</li>
+        </ul>
+      </div>
+
+      <div class="f-box">
+        <div class="f-box-head"><span>SOCIALS</span><i class="sq"></i></div>
+        <ul class="f-list">
+          <li><a href="https://github.com/Mahmoudtaha26" target="_blank" rel="noopener" data-cursor="hover">GitHub ↗</a></li>
+          <li><a href="mailto:mahmudaladl927@gmail.com" data-cursor="hover">Email ↗</a></li>
+          <li><a href="resume.pdf" download="Mahmoud_Taha_CV.pdf" data-cursor="hover">Download CV ↓</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Giant Edge-to-Edge Jet-Black Condensed Wordmark Reveal -->
+    <div class="footer-wordmark-wrap" id="footer-reveal">
+      <div class="footer-wordmark" id="mega" aria-label="Mahmoud Taha">MAHMOUD TAHA</div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>©<span id="year"></span> MAHMOUD TAHA</span>
+      <span>CYBERSECURITY &amp; FULL-STACK</span>
+      <span>OPEN FOR PROJECTS</span>
+      <span>PRESS [ ` ] FOR SHELL</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Cyber Terminal Easter Egg -->
+  <div id="term" class="term" aria-hidden="true">
+    <div class="term-bar">
+      <button type="button" class="dot-close" id="term-close" aria-label="Close terminal"></button>
+      <span></span><span></span>
+      <em>mahmoud@arch: ~ (type "help")</em>
+    </div>
+    <div id="term-out"></div>
+    <div class="term-in">
+      <span>$</span>
+      <input id="term-input" autocomplete="off" spellcheck="false" placeholder="try: whoami, neofetch, projects, sudo hire" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
